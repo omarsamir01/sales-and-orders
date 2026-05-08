@@ -1,0 +1,6 @@
+/bin/
+/obj/
+/data/*
+!/data/.gitkeep
+/exports/*
+!/exports/.gitkeep
